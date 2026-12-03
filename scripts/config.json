@@ -1,0 +1,315 @@
+{
+  "fuente": {
+    "nombre": "Cámara dIAra de la CGR",
+    "obra": "Puente sobre un río junto a una carretera",
+    "nota": "Las fotos originales están en una carpeta de Drive compartida en el curso. No se publican ni se enlazan: aquí solo hay copias reducidas y difuminadas."
+  },
+  "traza": {
+    "inicio": "2025-10-03",
+    "fin": "2025-11-19",
+    "hora_objetivo": "12:00",
+    "motivo": "Mismo ángulo de cámara; va del estribo y las formaletas hasta el tránsito sobre el puente; 45 fotos; incluye un hueco sin fotos (11–13 nov) y fines de semana."
+  },
+  "referencia": "20251003",
+  "salida": {
+    "ancho": 960,
+    "ancho_mini": 240,
+    "calidad_webp": 72
+  },
+  "analisis": {
+    "escala": 4,
+    "umbral_transitorio": 0.9,
+    "dilatar_transitorio_px": 4,
+    "cambio_estructura_zncc": 0.4,
+    "cambio_textura_min": 10,
+    "cambio_intensidad": 2.0,
+    "difuminado_sigma": 9,
+    "transitorio_area_max": 3500
+  },
+  "calidad": {
+    "brillo_min": 22,
+    "brillo_max": 80,
+    "contraste_min": 12,
+    "nitidez_relativa_mala": 0.35,
+    "nitidez_relativa_regular": 0.6,
+    "brillo_regular_min": 30,
+    "brillo_regular_max": 72
+  },
+  "angulo": {
+    "desplazamiento_max_px": 8
+  },
+  "actividad": {
+    "comentario": "Porcentaje de la zona de obra que cambió respecto a la foto anterior (sin contar carros ni personas de paso).",
+    "niveles": [
+      {
+        "nombre": "sin cambio visible",
+        "desde": 0
+      },
+      {
+        "nombre": "poco cambio",
+        "desde": 6
+      },
+      {
+        "nombre": "cambio medio",
+        "desde": 12
+      },
+      {
+        "nombre": "mucho cambio",
+        "desde": 20
+      }
+    ]
+  },
+  "dia_incompleto": {
+    "fotos_min": 100,
+    "nota": "La cámara toma una foto cada ~5 min de día y una por hora de noche (unas 145 por día). Con menos de 100, el día se marca como incompleto."
+  },
+  "zonas": {
+    "comentario": "Coordenadas en píxeles de la foto original (1280 × 1024).",
+    "estable": [
+      600,
+      140,
+      1180,
+      330
+    ],
+    "obra": [
+      [
+        0,
+        560
+      ],
+      [
+        560,
+        470
+      ],
+      [
+        1240,
+        440
+      ],
+      [
+        1280,
+        440
+      ],
+      [
+        1280,
+        880
+      ],
+      [
+        1100,
+        880
+      ],
+      [
+        600,
+        900
+      ],
+      [
+        0,
+        900
+      ]
+    ],
+    "objetos": [
+      [
+        0,
+        300
+      ],
+      [
+        1280,
+        260
+      ],
+      [
+        1280,
+        1024
+      ],
+      [
+        0,
+        1024
+      ]
+    ],
+    "difuminar_extra": {
+      "comentario": "Zonas agregadas a mano después de revisar cada foto (personas o vehículos que la detección automática no tapó). Formato: [x0, y0, x1, y1] en la foto original.",
+      "20251005": [
+        [
+          420,
+          310,
+          1000,
+          500
+        ]
+      ],
+      "20251007": [
+        [
+          760,
+          400,
+          860,
+          540
+        ]
+      ],
+      "20251013": [
+        [
+          800,
+          400,
+          960,
+          540
+        ]
+      ],
+      "20251015": [
+        [
+          780,
+          420,
+          980,
+          540
+        ]
+      ],
+      "20251024": [
+        [
+          800,
+          420,
+          900,
+          540
+        ]
+      ],
+      "20251027": [
+        [
+          880,
+          400,
+          1180,
+          540
+        ]
+      ],
+      "20251029": [
+        [
+          950,
+          420,
+          1060,
+          540
+        ]
+      ],
+      "20251030": [
+        [
+          0,
+          560,
+          420,
+          820
+        ],
+        [
+          960,
+          420,
+          1080,
+          540
+        ]
+      ],
+      "20251104": [
+        [
+          250,
+          560,
+          360,
+          760
+        ],
+        [
+          550,
+          520,
+          660,
+          720
+        ],
+        [
+          870,
+          440,
+          960,
+          560
+        ]
+      ],
+      "20251106": [
+        [
+          0,
+          560,
+          260,
+          760
+        ]
+      ],
+      "20251107": [
+        [
+          500,
+          420,
+          900,
+          540
+        ]
+      ],
+      "20251108": [
+        [
+          480,
+          280,
+          1280,
+          450
+        ],
+        [
+          0,
+          640,
+          200,
+          840
+        ]
+      ],
+      "20251109": [
+        [
+          0,
+          600,
+          200,
+          800
+        ]
+      ],
+      "20251110": [
+        [
+          680,
+          480,
+          800,
+          620
+        ]
+      ],
+      "20251114": [
+        [
+          780,
+          420,
+          1100,
+          560
+        ],
+        [
+          40,
+          540,
+          160,
+          700
+        ]
+      ],
+      "20251119": [
+        [
+          600,
+          330,
+          1280,
+          560
+        ]
+      ]
+    }
+  },
+  "chaleco": {
+    "comentario": "Colores fluorescentes de chalecos y cascos (HSV de OpenCV). Solo manchas pequeñas, del tamaño de una persona; se difumina el cuerpo completo alrededor.",
+    "rangos": [
+      {
+        "nombre": "amarillo-verde fluorescente",
+        "h_min": 30,
+        "h_max": 44,
+        "s_min": 95,
+        "v_min": 228
+      },
+      {
+        "nombre": "naranja fluorescente",
+        "h_min": 4,
+        "h_max": 14,
+        "s_min": 150,
+        "v_min": 220
+      }
+    ],
+    "area_min_px": 6,
+    "area_max_px": 600
+  },
+  "comparacion_confiable": {
+    "comentario": "Si las dos fotos se tomaron a horas o con luz muy distintas, o hay días sin fotos entre ellas, el cambio puede deberse a la luz.",
+    "max_diferencia_hora_min": 45,
+    "max_diferencia_brillo": 8,
+    "max_dias": 1
+  }
+}

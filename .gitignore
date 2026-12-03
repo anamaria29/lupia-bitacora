@@ -1,0 +1,8 @@
+node_modules/
+dist/
+src/.observablehq/cache/
+__pycache__/
+.pytest_cache/
+*.jpg
+*.jpeg
+.DS_Store

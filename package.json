@@ -1,0 +1,16 @@
+{
+  "name": "lupia-bitacora",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "observable preview",
+    "build": "observable build && node scripts/despues_de_construir.mjs",
+    "clean": "rimraf src/.observablehq/cache"
+  },
+  "dependencies": {
+    "@observablehq/framework": "1.13.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

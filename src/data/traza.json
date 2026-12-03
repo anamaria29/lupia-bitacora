@@ -1,0 +1,75 @@
+{
+ "fuente": {
+  "nombre": "Cámara dIAra de la CGR",
+  "obra": "Puente sobre un río junto a una carretera",
+  "nota": "Las fotos originales están en una carpeta de Drive compartida en el curso. No se publican ni se enlazan: aquí solo hay copias reducidas y difuminadas."
+ },
+ "traza": {
+  "inicio": "2025-10-03",
+  "fin": "2025-11-19",
+  "hora_objetivo": "12:00",
+  "motivo": "Mismo ángulo de cámara; va del estribo y las formaletas hasta el tránsito sobre el puente; 45 fotos; incluye un hueco sin fotos (11–13 nov) y fines de semana."
+ },
+ "dias_calendario": 48,
+ "dias_con_foto": 45,
+ "dias_sin_fotos": 3,
+ "referencia": "2025-10-03",
+ "umbrales": {
+  "calidad": {
+   "brillo_min": 22,
+   "brillo_max": 80,
+   "contraste_min": 12,
+   "nitidez_relativa_mala": 0.35,
+   "nitidez_relativa_regular": 0.6,
+   "brillo_regular_min": 30,
+   "brillo_regular_max": 72
+  },
+  "angulo": {
+   "desplazamiento_max_px": 8
+  },
+  "actividad": {
+   "comentario": "Porcentaje de la zona de obra que cambió respecto a la foto anterior (sin contar carros ni personas de paso).",
+   "niveles": [
+    {
+     "nombre": "sin cambio visible",
+     "desde": 0
+    },
+    {
+     "nombre": "poco cambio",
+     "desde": 6
+    },
+    {
+     "nombre": "cambio medio",
+     "desde": 12
+    },
+    {
+     "nombre": "mucho cambio",
+     "desde": 20
+    }
+   ]
+  },
+  "dia_incompleto": {
+   "fotos_min": 100,
+   "nota": "La cámara toma una foto cada ~5 min de día y una por hora de noche (unas 145 por día). Con menos de 100, el día se marca como incompleto."
+  },
+  "comparacion_confiable": {
+   "comentario": "Si las dos fotos se tomaron a horas o con luz muy distintas, o hay días sin fotos entre ellas, el cambio puede deberse a la luz.",
+   "max_diferencia_hora_min": 45,
+   "max_diferencia_brillo": 8,
+   "max_dias": 1
+  }
+ },
+ "descartadas": [
+  {
+   "fecha": "2025-11-18",
+   "archivo_original": "20251118-112804.jpg",
+   "motivo": "Era la más cercana al mediodía, pero salió sobreexpuesta y con rayas; se usó la siguiente más cercana.",
+   "brillo": 93.8,
+   "contraste": 10.8,
+   "nitidez": 303,
+   "calidad": "mala",
+   "calidad_motivo": "sobreexpuesta, sin contraste"
+  }
+ ],
+ "generado": "2026-12-02"
+}

@@ -1,0 +1,414 @@
+{
+ "dias": {
+  "20251003": {
+   "fotos_tomadas": 123,
+   "primera_hora": "07:36",
+   "ultima_hora": "23:04",
+   "elegida": {
+    "archivo": "20251003-120512.jpg"
+   },
+   "descartadas": []
+  },
+  "20251004": {
+   "fotos_tomadas": 146,
+   "primera_hora": "00:05",
+   "ultima_hora": "23:04",
+   "elegida": {
+    "archivo": "20251004-120033.jpg"
+   },
+   "descartadas": []
+  },
+  "20251005": {
+   "fotos_tomadas": 146,
+   "primera_hora": "00:04",
+   "ultima_hora": "23:05",
+   "elegida": {
+    "archivo": "20251005-115944.jpg"
+   },
+   "descartadas": []
+  },
+  "20251006": {
+   "fotos_tomadas": 143,
+   "primera_hora": "00:05",
+   "ultima_hora": "23:00",
+   "elegida": {
+    "archivo": "20251006-120046.jpg"
+   },
+   "descartadas": []
+  },
+  "20251007": {
+   "fotos_tomadas": 145,
+   "primera_hora": "00:00",
+   "ultima_hora": "23:01",
+   "elegida": {
+    "archivo": "20251007-120133.jpg"
+   },
+   "descartadas": []
+  },
+  "20251008": {
+   "fotos_tomadas": 143,
+   "primera_hora": "00:01",
+   "ultima_hora": "23:03",
+   "elegida": {
+    "archivo": "20251008-115752.jpg"
+   },
+   "descartadas": []
+  },
+  "20251009": {
+   "fotos_tomadas": 144,
+   "primera_hora": "00:04",
+   "ultima_hora": "23:00",
+   "elegida": {
+    "archivo": "20251009-120012.jpg"
+   },
+   "descartadas": []
+  },
+  "20251010": {
+   "fotos_tomadas": 143,
+   "primera_hora": "00:00",
+   "ultima_hora": "23:00",
+   "elegida": {
+    "archivo": "20251010-115955.jpg"
+   },
+   "descartadas": []
+  },
+  "20251011": {
+   "fotos_tomadas": 146,
+   "primera_hora": "00:00",
+   "ultima_hora": "23:02",
+   "elegida": {
+    "archivo": "20251011-120220.jpg"
+   },
+   "descartadas": []
+  },
+  "20251012": {
+   "fotos_tomadas": 146,
+   "primera_hora": "00:02",
+   "ultima_hora": "23:04",
+   "elegida": {
+    "archivo": "20251012-115849.jpg"
+   },
+   "descartadas": []
+  },
+  "20251013": {
+   "fotos_tomadas": 145,
+   "primera_hora": "00:04",
+   "ultima_hora": "23:04",
+   "elegida": {
+    "archivo": "20251013-120203.jpg"
+   },
+   "descartadas": []
+  },
+  "20251014": {
+   "fotos_tomadas": 144,
+   "primera_hora": "00:04",
+   "ultima_hora": "23:04",
+   "elegida": {
+    "archivo": "20251014-120247.jpg"
+   },
+   "descartadas": []
+  },
+  "20251015": {
+   "fotos_tomadas": 145,
+   "primera_hora": "00:04",
+   "ultima_hora": "23:02",
+   "elegida": {
+    "archivo": "20251015-120102.jpg"
+   },
+   "descartadas": []
+  },
+  "20251016": {
+   "fotos_tomadas": 144,
+   "primera_hora": "00:02",
+   "ultima_hora": "23:00",
+   "elegida": {
+    "archivo": "20251016-120015.jpg"
+   },
+   "descartadas": []
+  },
+  "20251017": {
+   "fotos_tomadas": 146,
+   "primera_hora": "00:00",
+   "ultima_hora": "23:05",
+   "elegida": {
+    "archivo": "20251017-115840.jpg"
+   },
+   "descartadas": []
+  },
+  "20251018": {
+   "fotos_tomadas": 146,
+   "primera_hora": "00:05",
+   "ultima_hora": "23:04",
+   "elegida": {
+    "archivo": "20251018-120128.jpg"
+   },
+   "descartadas": []
+  },
+  "20251019": {
+   "fotos_tomadas": 146,
+   "primera_hora": "00:04",
+   "ultima_hora": "23:05",
+   "elegida": {
+    "archivo": "20251019-115949.jpg"
+   },
+   "descartadas": []
+  },
+  "20251020": {
+   "fotos_tomadas": 144,
+   "primera_hora": "00:05",
+   "ultima_hora": "23:05",
+   "elegida": {
+    "archivo": "20251020-120241.jpg"
+   },
+   "descartadas": []
+  },
+  "20251021": {
+   "fotos_tomadas": 145,
+   "primera_hora": "00:05",
+   "ultima_hora": "23:04",
+   "elegida": {
+    "archivo": "20251021-120220.jpg"
+   },
+   "descartadas": []
+  },
+  "20251022": {
+   "fotos_tomadas": 142,
+   "primera_hora": "00:05",
+   "ultima_hora": "23:02",
+   "elegida": {
+    "archivo": "20251022-120132.jpg"
+   },
+   "descartadas": []
+  },
+  "20251023": {
+   "fotos_tomadas": 144,
+   "primera_hora": "00:02",
+   "ultima_hora": "23:01",
+   "elegida": {
+    "archivo": "20251023-115940.jpg"
+   },
+   "descartadas": []
+  },
+  "20251024": {
+   "fotos_tomadas": 145,
+   "primera_hora": "00:01",
+   "ultima_hora": "23:00",
+   "elegida": {
+    "archivo": "20251024-115859.jpg"
+   },
+   "descartadas": []
+  },
+  "20251025": {
+   "fotos_tomadas": 146,
+   "primera_hora": "00:01",
+   "ultima_hora": "23:03",
+   "elegida": {
+    "archivo": "20251025-115737.jpg"
+   },
+   "descartadas": []
+  },
+  "20251026": {
+   "fotos_tomadas": 146,
+   "primera_hora": "00:03",
+   "ultima_hora": "23:05",
+   "elegida": {
+    "archivo": "20251026-115911.jpg"
+   },
+   "descartadas": []
+  },
+  "20251027": {
+   "fotos_tomadas": 144,
+   "primera_hora": "00:05",
+   "ultima_hora": "23:03",
+   "elegida": {
+    "archivo": "20251027-120204.jpg"
+   },
+   "descartadas": []
+  },
+  "20251028": {
+   "fotos_tomadas": 142,
+   "primera_hora": "00:03",
+   "ultima_hora": "23:01",
+   "elegida": {
+    "archivo": "20251028-120006.jpg"
+   },
+   "descartadas": []
+  },
+  "20251029": {
+   "fotos_tomadas": 143,
+   "primera_hora": "00:01",
+   "ultima_hora": "23:04",
+   "elegida": {
+    "archivo": "20251029-115842.jpg"
+   },
+   "descartadas": []
+  },
+  "20251030": {
+   "fotos_tomadas": 142,
+   "primera_hora": "00:04",
+   "ultima_hora": "23:03",
+   "elegida": {
+    "archivo": "20251030-120149.jpg"
+   },
+   "descartadas": []
+  },
+  "20251031": {
+   "fotos_tomadas": 144,
+   "primera_hora": "00:03",
+   "ultima_hora": "23:00",
+   "elegida": {
+    "archivo": "20251031-115958.jpg"
+   },
+   "descartadas": []
+  },
+  "20251101": {
+   "fotos_tomadas": 146,
+   "primera_hora": "00:01",
+   "ultima_hora": "23:03",
+   "elegida": {
+    "archivo": "20251101-120228.jpg"
+   },
+   "descartadas": []
+  },
+  "20251102": {
+   "fotos_tomadas": 146,
+   "primera_hora": "00:03",
+   "ultima_hora": "23:05",
+   "elegida": {
+    "archivo": "20251102-115900.jpg"
+   },
+   "descartadas": []
+  },
+  "20251103": {
+   "fotos_tomadas": 142,
+   "primera_hora": "00:05",
+   "ultima_hora": "23:03",
+   "elegida": {
+    "archivo": "20251103-115911.jpg"
+   },
+   "descartadas": []
+  },
+  "20251104": {
+   "fotos_tomadas": 144,
+   "primera_hora": "00:03",
+   "ultima_hora": "23:00",
+   "elegida": {
+    "archivo": "20251104-120236.jpg"
+   },
+   "descartadas": []
+  },
+  "20251105": {
+   "fotos_tomadas": 123,
+   "primera_hora": "00:00",
+   "ultima_hora": "23:02",
+   "elegida": {
+    "archivo": "20251105-120057.jpg"
+   },
+   "descartadas": []
+  },
+  "20251106": {
+   "fotos_tomadas": 144,
+   "primera_hora": "00:02",
+   "ultima_hora": "23:04",
+   "elegida": {
+    "archivo": "20251106-120141.jpg"
+   },
+   "descartadas": []
+  },
+  "20251107": {
+   "fotos_tomadas": 143,
+   "primera_hora": "00:04",
+   "ultima_hora": "23:00",
+   "elegida": {
+    "archivo": "20251107-115735.jpg"
+   },
+   "descartadas": []
+  },
+  "20251108": {
+   "fotos_tomadas": 146,
+   "primera_hora": "00:00",
+   "ultima_hora": "23:03",
+   "elegida": {
+    "archivo": "20251108-120237.jpg"
+   },
+   "descartadas": []
+  },
+  "20251109": {
+   "fotos_tomadas": 145,
+   "primera_hora": "00:03",
+   "ultima_hora": "23:03",
+   "elegida": {
+    "archivo": "20251109-120027.jpg"
+   },
+   "descartadas": []
+  },
+  "20251110": {
+   "fotos_tomadas": 60,
+   "primera_hora": "00:03",
+   "ultima_hora": "10:51",
+   "elegida": {
+    "archivo": "20251110-105123.jpg"
+   },
+   "descartadas": []
+  },
+  "20251114": {
+   "fotos_tomadas": 118,
+   "primera_hora": "07:39",
+   "ultima_hora": "23:04",
+   "elegida": {
+    "archivo": "20251114-115825.jpg"
+   },
+   "descartadas": []
+  },
+  "20251115": {
+   "fotos_tomadas": 146,
+   "primera_hora": "00:03",
+   "ultima_hora": "23:04",
+   "elegida": {
+    "archivo": "20251115-115916.jpg"
+   },
+   "descartadas": []
+  },
+  "20251116": {
+   "fotos_tomadas": 145,
+   "primera_hora": "00:04",
+   "ultima_hora": "23:01",
+   "elegida": {
+    "archivo": "20251116-120047.jpg"
+   },
+   "descartadas": []
+  },
+  "20251117": {
+   "fotos_tomadas": 105,
+   "primera_hora": "00:01",
+   "ultima_hora": "23:03",
+   "elegida": {
+    "archivo": "20251117-130145.jpg"
+   },
+   "descartadas": []
+  },
+  "20251118": {
+   "fotos_tomadas": 120,
+   "primera_hora": "00:03",
+   "ultima_hora": "23:00",
+   "elegida": {
+    "archivo": "20251118-123650.jpg"
+   },
+   "descartadas": [
+    {
+     "archivo": "20251118-112804.jpg",
+     "motivo": "Era la más cercana al mediodía, pero salió sobreexpuesta y con rayas; se usó la siguiente más cercana."
+    }
+   ]
+  },
+  "20251119": {
+   "fotos_tomadas": 34,
+   "primera_hora": "00:00",
+   "ultima_hora": "08:26",
+   "elegida": {
+    "archivo": "20251119-082634.jpg"
+   },
+   "descartadas": []
+  }
+ }
+}
