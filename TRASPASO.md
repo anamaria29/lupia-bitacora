@@ -9,7 +9,7 @@ Estado al 6 dic 2026. Entrega de la Fase III: **9 dic 2026**.
 - Páginas: **Principal** (resumen, línea de tiempo por día, visor, detalle con comparación y evidencia), **Método** y **Evidencia**.
 - Fotos reducidas a 960 px, con personas y vehículos difuminados (automático + revisión a mano de las 45).
 - Pruebas aprobadas: datos (pytest), accesibilidad axe WCAG 2.2 (0 errores), teclado, 390 y 1440 px.
-- Vista previa privada en Claude (Luis puede compartirla desde claude.ai).
+- Sitio público: https://luisr22518.github.io/lupia-bitacora/
 
 ## 2. Decisiones aprobadas (modelo de Munzner)
 - **Nivel 1:** un solo usuario, el fiscalizador.
@@ -18,9 +18,10 @@ Estado al 6 dic 2026. Entrega de la Fase III: **9 dic 2026**.
 - **Nivel 4:** Observable Framework, Python una sola vez, GitHub Pages.
 
 ## 3. Pendiente para el 9 dic (en orden)
-1. Crear en GitHub (cuenta LuisR22518) el repo **público y vacío** `lupia-bitacora`.
-2. Subir este repositorio: `git remote add origin https://github.com/LuisR22518/lupia-bitacora.git` y luego `git push -u origin main`.
-3. En el repo: Settings → Pages → Source: **GitHub Actions**. El workflow construye y publica solo.
+1. ✅ Repo y sitio publicados (6 dic):
+   - Sitio: https://luisr22518.github.io/lupia-bitacora/
+   - Código: https://github.com/LuisR22518/lupia-bitacora
+   - Cada push a `main` vuelve a publicar el sitio solo.
 4. **Prueba de usabilidad con al menos 1 persona** (idealmente con perfil de fiscalizador). Sugerencia de tareas:
    - ¿Qué día hubo el mayor cambio?
    - ¿Qué días no tienen fotos y qué significa eso?
