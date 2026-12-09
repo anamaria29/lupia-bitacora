@@ -1,4 +1,4 @@
-import {el, fechaCorta, fechaLarga, pct, leerGuardado, guardar, mayuscula, CLAVE_EVIDENCIA} from "./util.js";
+import {el, fechaCorta, fechaLarga, pct, leerGuardado, guardar, mayuscula, CLAVE_EVIDENCIA, actualizarContadorEvidencia} from "./util.js";
 
 function csv(valores) {
   return valores.map((v) => `"${String(v ?? "").replaceAll('"', '""')}"`).join(",");
@@ -28,6 +28,7 @@ export function montarEvidencia(raiz, {fotos, dias}) {
   }
 
   function pintar() {
+    actualizarContadorEvidencia();
     const guardados = items();
     lista.replaceChildren();
     botonImprimir.disabled = botonCsv.disabled = botonBorrar.disabled = !guardados.length;

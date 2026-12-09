@@ -163,6 +163,20 @@ textarea { width: 100%; font: .95rem var(--texto); padding: 8px; border: 1px sol
 .evidencia-item img { border: 1px solid var(--linea); aspect-ratio: 5 / 4; width: 240px; }
 .evidencia-nota { white-space: pre-wrap; border-left: 3px solid var(--azul); padding-left: 10px; margin-top: 6px; }
 
+.enlace-accion {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: var(--azul);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.enlace-accion:hover {
+  color: var(--tinta);
+}
+
 @media (max-width: 860px) {
   #observablehq-center { padding: 0 14px 40px; }
   .capa-resumen, .visor, .detalle-grilla { grid-template-columns: 1fr; }

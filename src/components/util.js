@@ -76,7 +76,17 @@ export function guardar(clave, valor) {
 
 export const CLAVE_EVIDENCIA = "lupia-bitacora-evidencia";
 
-// Marca en la cabecera la página actual.
+export function actualizarContadorEvidencia() {
+  const n = leerGuardado(CLAVE_EVIDENCIA, []).length;
+  for (const a of document.querySelectorAll(".cabecera nav a")) {
+    const destino = a.getAttribute("href").split("/").pop();
+    if (destino === "evidencia.html") {
+      a.textContent = n > 0 ? `Evidencia (${n})` : "Evidencia";
+    }
+  }
+}
+
+// Marca en la cabecera la página actual y actualiza el contador de evidencia.
 export function marcarPagina() {
   const actual = location.pathname.split("/").pop() || "index.html";
   for (const a of document.querySelectorAll(".cabecera nav a")) {
@@ -84,6 +94,7 @@ export function marcarPagina() {
     if (destino === actual || (actual === "" && destino === "index.html")) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   }
+  actualizarContadorEvidencia();
 }
 
 export function mayuscula(texto) {

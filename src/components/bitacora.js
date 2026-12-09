@@ -1,4 +1,4 @@
-import {el, fechaCorta, fechaLarga, mesCorto, pct, numero, indiceNivel, leerGuardado, guardar, mayuscula, CLAVE_EVIDENCIA} from "./util.js";
+import {el, fechaCorta, fechaLarga, mesCorto, pct, numero, indiceNivel, leerGuardado, guardar, mayuscula, CLAVE_EVIDENCIA, actualizarContadorEvidencia} from "./util.js";
 
 const VELOCIDAD_MS = 700;
 
@@ -21,11 +21,31 @@ export function montarBitacora(raiz, {fotos, dias, traza}) {
   };
 
   // ---------- Capa 1: resumen ----------
-  const frase = [
-    `Del ${fechaCorta(traza.traza.inicio)} al ${fechaCorta(traza.traza.fin)} de ${traza.traza.fin.slice(0, 4)} hay foto del mediodía en ${conFoto.length} de ${dias.length} días.`,
-    mayor ? `El cambio más grande se vio el ${fechaCorta(mayor.fecha)}.` : "",
-    `${sinFotos.length} días no tienen fotos y en ${sinCambio.length} no se ve cambio.`
-  ].join(" ");
+  const irAMayorCambio = () => {
+    if (!mayor) return;
+    const idxMayor = dias.findIndex((d) => d.fecha === mayor.fecha);
+    if (idxMayor < 0) return;
+    estado.detalle = true;
+    seleccionar(idxMayor, true);
+    detalle.scrollIntoView({behavior: "smooth", block: "start"});
+  };
+
+ const parrafoFrase = el("p", {class: "frase"},
+    `Del ${fechaCorta(traza.traza.inicio)} al ${fechaCorta(traza.traza.fin)} de ${traza.traza.fin.slice(0, 4)} hay foto del mediodía en ${conFoto.length} de ${dias.length} días. `
+  );
+  if (mayor) {
+    parrafoFrase.append(
+      "El cambio más grande se vio el ",
+      el("button", {
+        type: "button",
+        class: "enlace-accion",
+        onclick: irAMayorCambio,
+        title: `Ir al ${fechaLarga(mayor.fecha)} (${pct(mayor.cambio_pct)}) y abrir detalle`
+      }, fechaCorta(mayor.fecha)),
+      ". "
+    );
+  }
+  parrafoFrase.append(`${sinFotos.length} días no tienen fotos y en ${sinCambio.length} no se ve cambio.`);
 
   const cifra = (n, texto, clase) => el("div", {class: `cifra ${clase || ""}`}, el("span", {class: "cifra-n"}, numero(n)), el("span", {class: "cifra-t"}, texto));
 
@@ -37,7 +57,7 @@ export function montarBitacora(raiz, {fotos, dias, traza}) {
   const resumen = el("section", {class: "capa capa-resumen", "aria-labelledby": "t-resumen"},
     el("div", {class: "resumen-texto"},
       el("h2", {id: "t-resumen", class: "rotulo"}, "Resumen"),
-      el("p", {class: "frase"}, frase),
+      parrafoFrase,
       el("div", {class: "cifras"},
         cifra(conFoto.length, "días con foto"),
         cifra(sinFotos.length, "días sin fotos", "cifra-sin"),
@@ -255,6 +275,10 @@ export function montarBitacora(raiz, {fotos, dias, traza}) {
     const previa = leerGuardado(CLAVE_EVIDENCIA, []).find((x) => x.fecha === d.fecha);
     nota.value = previa ? previa.nota : "";
     mensajeEvidencia.textContent = previa ? "Este día ya está en la evidencia; guardar de nuevo actualiza la nota." : "";
+
+    estado.comparar = f && f.comparado_con ? f.comparado_con : null;
+    selectComparar.value = estado.comparar || "";
+
     pintarComparar();
   }
 
@@ -288,9 +312,10 @@ export function montarBitacora(raiz, {fotos, dias, traza}) {
     resto.push({fecha: d.fecha, nota: nota.value.trim(), guardado: new Date().toISOString()});
     resto.sort((a, b) => a.fecha.localeCompare(b.fecha));
     const ok = guardar(CLAVE_EVIDENCIA, resto);
+    if (ok) actualizarContadorEvidencia();
     mensajeEvidencia.replaceChildren(ok
-      ? el("span", {}, `Guardado. Hay ${resto.length} ${resto.length === 1 ? "día" : "días"} en la evidencia. `, el("a", {href: "./evidencia.html"}, "Ver evidencia"))
-      : "Este navegador no permite guardar. Copie la nota a mano.");
+        ? el("span", {}, `Guardado. Hay ${resto.length} ${resto.length === 1 ? "día" : "días"} en la evidencia. `, el("a", {href: "./evidencia.html"}, "Ver evidencia"))
+        : "Este navegador no permite guardar. Copie la nota a mano.");
   }
 
   tiempo.addEventListener("keydown", (e) => {
