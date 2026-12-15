@@ -102,6 +102,16 @@ export function montarBitacora(raiz, {fotos, dias, traza}) {
   const botonPrev = el("button", {type: "button", class: "boton", "aria-label": "Día anterior", onclick: () => seleccionar(estado.i - 1, true)}, "◀");
   const botonSig = el("button", {type: "button", class: "boton", "aria-label": "Día siguiente", onclick: () => seleccionar(estado.i + 1, true)}, "▶");
 
+  // Desplegable de fecha: alternativa a la línea de tiempo, sincronizada con ella.
+  const selectFecha = el("select", {class: "selector", id: "elegir-fecha", onchange: (e) => seleccionar(Number(e.target.value), true)},
+    ...dias.map((d, i) => {
+      const f = porFecha.get(d.fecha);
+      const texto = `${mayuscula(d.dia_semana.slice(0, 3))} ${fechaCorta(d.fecha)} · ${f ? (f.cambio_pct === null ? "primer día" : f.actividad) : "sin fotos"}`;
+      return el("option", {value: i}, texto);
+    }));
+  const elegirFecha = el("div", {class: "elegir-fecha"},
+    el("label", {for: "elegir-fecha"}, "Ir a la fecha"), selectFecha);
+
   const imgVisor = el("img", {class: "foto", alt: "", width: 960, height: 768});
   const mapaVisor = el("img", {class: "mapa", alt: "", width: 960, height: 768, "aria-hidden": "true"});
   const vacio = el("div", {class: "vacio rayado"}, el("p", {}, "Sin fotos este día"), el("p", {class: "pequeno"}, "La cámara no subió ninguna foto. No es lo mismo que un día sin trabajo."));
@@ -118,6 +128,7 @@ export function montarBitacora(raiz, {fotos, dias, traza}) {
 
   const tiempo = el("section", {class: "capa capa-tiempo", "aria-labelledby": "t-tiempo"},
     el("h2", {id: "t-tiempo", class: "rotulo"}, "Línea de tiempo"),
+    elegirFecha,
     el("div", {class: "tira-dias", tabindex: "-1"}, meses, tira, semana),
     leyenda,
     el("div", {class: "visor"},
@@ -210,6 +221,7 @@ export function montarBitacora(raiz, {fotos, dias, traza}) {
     }
     botones.forEach((b, j) => (j === estado.i ? b.setAttribute("aria-current", "date") : b.removeAttribute("aria-current")));
     barra.value = estado.i;
+    selectFecha.value = String(estado.i);
     botonPrev.disabled = estado.i === 0;
     botonSig.disabled = estado.i === dias.length - 1;
 
