@@ -75,6 +75,8 @@ p { margin: 0 0 .75rem; }
 
 /* capa 2: línea de tiempo */
 .tira-dias { overflow-x: auto; padding-bottom: 4px; }
+.elegir-fecha { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 0 0 12px; font-size: .9rem; color: var(--gris); }
+.elegir-fecha label { font-weight: 700; }
 .meses, .dias, .semana { display: grid; grid-template-columns: repeat(var(--n, 48), minmax(18px, 1fr)); gap: 3px; min-width: 900px; }
 .meses span { font: 700 .8rem var(--maquina); white-space: nowrap; }
 .semana span { font: .7rem var(--maquina); color: var(--gris); text-align: center; }
